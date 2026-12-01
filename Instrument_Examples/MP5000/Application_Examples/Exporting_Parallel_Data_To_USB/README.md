@@ -19,3 +19,4 @@ There are two primary methods for parallel measurement provided in this script. 
 * “end_scan()” will end the measurements without exporting to USB.
 4. Connect sensors/resistive loads to all channels. The script is designed to work with an even number of channels. If using an odd number of channels simply do not connect the final channel. 
 5. When the script is run, it will begin measuring across all channels. Intermittently the user may want to export previous data to a USB. This can be done by sending “pause_export_resume()” to the mainframe through the TSP terminal. 
+
